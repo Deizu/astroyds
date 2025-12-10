@@ -35,7 +35,6 @@ class Player(CircleShape):
         self.shot_cooldown = PLAYER_SHOT_COOLDOWN_SECONDS
         new_shot = Shot(self.position.x, self.position.y, SHOT_RADIUS)
         new_shot.velocity = pygame.Vector2(0, 1).rotate(self.rotation) * PLAYER_SHOOT_SPEED
-        print(f"Shot fired at {new_shot.position}, heading {new_shot.velocity}")
 
     def update(self, dt):
         keys = pygame.key.get_pressed()
